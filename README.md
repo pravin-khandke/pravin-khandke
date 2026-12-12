@@ -49,7 +49,7 @@ Four DOI registered publications appeared in 2026, and three of them are sole au
 - *A Threat Model and Illustrative Security Assessment of the Model Context Protocol: Attack Reproduction and a Layered Mitigation Stack for Stateless Streamable-HTTP Operation.* GEn-CITy 2026, University of Southampton Malaysia. Co-author and presenting author, September 2026. Presented and not yet indexed.
 - *Designing Adaptive Human-in-the-Loop Interfaces for Enhanced Collaborative Incident Management.* International Journal of Computer Applications, 2026. Sole author. [DOI](https://doi.org/10.5120/ijca8b1e2a0394d8)
 - *Scalable Event-Driven Architectures for Distributed Retail Data Collection Using ActiveMQ Artemis.* IEEE ICCBI 2026, presented in Dubai. Sole author. [DOI](https://doi.org/10.1109/iccbi68589.2026.11619835)
-- A paper on margin preserving dynamic pricing. IEEE IWIS 2026. Third author. [DOI](https://doi.org/10.1109/iwis70716.2026.11667738)
+- *An Event-Driven Context-Aware Framework for Margin-Preserving Dynamic Pricing in High-Velocity Retail Commerce Systems.* IEEE IWIS 2026. Third author. [DOI](https://doi.org/10.1109/iwis70716.2026.11667738)
 
 Identifiers for each are on [ORCID](https://orcid.org/0009-0004-9693-9334).
 
